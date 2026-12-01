@@ -1,0 +1,28 @@
+
+
+State : 
+    - the state of the map at the moment where states of the us are marked as visited if 
+    already went through and cannot be returned to 0 if not visited yet 1 if visited 2 if 
+    visited and cuurently the city we are in 
+
+Initial state :
+    - all the states of the us map is marked as unvisited but one which is the start of the
+    raod trip (for this project we will start at the 17 7611 5184)
+
+Final state :
+    -the state where all the states and cities have been visited an marked as 1 on the map 
+
+Definition of an action : 
+    -moving from the a city to another and from a state to another marking the new one 
+    from 0 to 2 and the one that was priviously 2 become 1
+
+Possible Actions of each state :
+    - choosing one of the cities and marking the current one as 1 the new one as 2
+
+Succession function :
+    - choosing a city to go to and changing the current state according to the action
+
+Cost of each action :
+    -the distance between two cities which is defined by :
+                d(u, v) = ( (xu − xv)2 + (yu − yv) )**0,5
+

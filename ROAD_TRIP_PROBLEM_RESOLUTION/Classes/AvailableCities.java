@@ -1,0 +1,57 @@
+package Classes;
+
+public class AvailableCities {
+    public final City[] cities = {
+        new City(1,new Coordonate(6734,1453)),
+        new City(2,new Coordonate(2233,10)),
+        new City(3,new Coordonate(5530,1424)),
+        new City(4,new Coordonate(401,841)),
+        new City(5,new Coordonate(3082,1644)),
+        new City(6,new Coordonate(7608,4458)),
+        new City(7,new Coordonate(7573,3716)),
+        new City(8,new Coordonate(7265,1268)),
+        new City(9,new Coordonate(6898,1885)),
+        new City(10,new Coordonate(1112,204)),
+        new City(11,new Coordonate(5468,260)),
+        new City(12,new Coordonate(5989,287)),
+        new City(13,new Coordonate(4706,267)),
+        new City(14,new Coordonate(4612,203)),
+        new City(15,new Coordonate(6347,268)),
+        new City(16,new Coordonate(6107,669)),
+        new City(17,new Coordonate(7611,518)),
+        new City(18,new Coordonate(7462,359)),
+        new City(19,new Coordonate(7732,472)),
+        new City(20,new Coordonate(5900,356)),
+        new City(21,new Coordonate(4483,336)),
+        new City(22,new Coordonate(6101,111)),
+        new City(23,new Coordonate(5199,218)),
+        new City(24,new Coordonate(1633,280)),
+        new City(25,new Coordonate(4307,232)),
+        new City(26,new Coordonate(675,1006)),
+        new City(27,new Coordonate(7555,481)),
+        new City(28,new Coordonate(7541,398)),
+        new City(29,new Coordonate(3177,756)),
+        new City(30,new Coordonate(7352,450)),
+        new City(31,new Coordonate(7545,280)),
+        new City(32,new Coordonate(3245,330)),
+        new City(33,new Coordonate(6426,317)),
+        new City(34,new Coordonate(4608,119)),
+        new City(35,new Coordonate(23,2216)),
+        new City(36,new Coordonate(7248,377)),
+        new City(37,new Coordonate(7762,459)),
+        new City(38,new Coordonate(7392,224)),
+        new City(39,new Coordonate(3484,282)),
+        new City(40,new Coordonate(6271,213)),
+        new City(41,new Coordonate(4985,140)),
+        new City(42,new Coordonate(1916,156)),
+        new City(43,new Coordonate(7280,489)),
+        new City(44,new Coordonate(7509,323)),
+        new City(45,new Coordonate(10,2676)),
+        new City(46,new Coordonate(6807,299)),
+        new City(47,new Coordonate(5185,325)),
+        new City(48,new Coordonate(3023,194))
+    };
+
+    public AvailableCities() {
+    }
+}
